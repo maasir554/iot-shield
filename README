@@ -1,0 +1,30 @@
+# IoT Shield
+
+Machine learning experiments for detecting malicious IoT network traffic using the IoT-23 dataset.
+
+## Dataset
+
+Current scenario:
+
+- CTU-IoT-Malware-Capture-34-1 (Mirai)
+
+Source:
+
+https://www.stratosphereips.org/datasets-iot23
+
+## Setup
+
+1. Create & use virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+2. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+3. Run the script to get data set
+```bash
+bash ./scripts/get_data.sh
+```

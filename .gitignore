@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Data - dataset can be downloaded from the script provided.
+data/
+
+# Models
+models/
+
+# Generated outputs
+reports/
+*.pkl
+*.joblib
+
+# Logs
+*.log
